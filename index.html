@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servi-Express | Mantenimiento de Albercas, Limpieza de Oficinas y Jardines</title>
+  <meta name="description" content="Servi-Express: soluciones integrales para el mantenimiento de albercas, limpieza de oficinas y departamentos, y mantenimiento de jardines. Servicio profesional, confiable y de calidad. Cotiza por WhatsApp.">
+  <meta name="keywords" content="mantenimiento de albercas, limpieza de oficinas, limpieza de departamentos, mantenimiento de jardines, servicio de limpieza profesional, Servi-Express">
+  <meta property="og:title" content="Servi-Express | Soluciones que facilitan tu día a día">
+  <meta property="og:description" content="Mantenimiento de albercas, limpieza de oficinas y departamentos, y mantenimiento de jardines. Calidad, confianza y atención al detalle.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-full.png">
+  <link rel="icon" type="image/png" href="assets/logo-icon.png">
+  <link rel="apple-touch-icon" href="assets/logo-icon.png">
+
+  <!-- Fonts: Roboto (títulos) + Open Sans (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       LOADER
+  ══════════════════════════════════════════════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img src="assets/logo-full.png" alt="" class="loader-logo">
+      <div class="loader-spinner" aria-hidden="true"></div>
+      <span class="loader-text">Cargando<span class="loader-dots"><span>.</span><span>.</span><span>.</span></span></span>
+    </div>
+    <div class="loader-curtain l-c1"></div>
+    <div class="loader-curtain l-c2"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <div class="nav-inner">
+
+        <a href="#hero" class="nav-logo" aria-label="Servi-Express — inicio">
+          <img src="assets/logo-full.png" alt="Servi-Express — Soluciones que facilitan tu día a día" class="nav-logo-img">
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <a href="https://wa.me/529841659240?text=Hola%2C%20visit%C3%A9%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios."
+           target="_blank" rel="noopener noreferrer" class="btn-wa nav-cta">
+          <i class="fa-brands fa-whatsapp"></i>
+          WhatsApp
+        </a>
+
+        <button class="hamburger" id="hamburger"
+                aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mob-menu" aria-label="Menú móvil">
+      <a href="#hero">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://wa.me/529841659240?text=Hola%2C%20visit%C3%A9%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios."
+         target="_blank" rel="noopener noreferrer" class="mob-wa">
+        <i class="fa-brands fa-whatsapp"></i> Escribir por WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <main>
+    <section id="hero" aria-labelledby="hero-heading">
+
+      <!-- Parallax background image (fixed + movimiento) -->
+      <div class="hero-bg" id="hero-bg" aria-hidden="true"
+           style="background-image:url('assets/equipo-hero.png');"></div>
+      <!-- Overlays -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <!-- Canvas particle bubbles -->
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-scanline" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <div class="hero-badge" id="hero-badge" aria-hidden="true">
+            <div class="badge-dot"></div>
+            Disponible ahora · Cotiza por WhatsApp
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            <span class="line"><span>Soluciones integrales</span></span>
+            <span class="line"><span>para espacios</span></span>
+            <span class="line"><span><span class="accent" id="hero-accent">impecables.</span></span></span>
+          </h1>
+
+          <p class="hero-sub" id="hero-sub">
+            En <strong>Servi-Express</strong> cuidamos cada detalle de tu alberca, oficina o jardín
+            para que tú solo te preocupes por disfrutar tus espacios.
+          </p>
+
+          <div class="hero-ctas" id="hero-ctas">
+            <a href="https://wa.me/529841659240?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20con%20Servi-Express."
+               target="_blank" rel="noopener noreferrer" class="btn-gold">
+              Cotiza tu Servicio
+              <i class="fa-solid fa-arrow-right" style="font-size:12px;"></i>
+            </a>
+            <a href="#servicios" class="btn-outline">
+              <i class="fa-solid fa-broom" style="font-size:15px; color:var(--green);"></i>
+              Ver Servicios
+            </a>
+          </div>
+
+          <div class="hero-trust" id="hero-trust" aria-label="Credenciales">
+            <div class="trust-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              Personal capacitado
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-leaf"></i>
+              Productos de calidad
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-clock"></i>
+              Servicio puntual
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-mouse">
+          <div class="scroll-mouse-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         MARQUEE
+    ══════════════════════════════════════════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner" id="marquee"></div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         NOSOTROS — Por qué elegirnos
+    ══════════════════════════════════════════════════ -->
+    <section id="nosotros" aria-labelledby="why-heading">
+      <div class="container">
+
+        <div class="why-header">
+          <div class="reveal">
+            <div class="label">La diferencia Servi-Express</div>
+            <h2 class="why-quote" id="why-heading">
+              La limpieza no siempre está en lo obvio…
+              <em> está en la atención al detalle.</em>
+            </h2>
+          </div>
+          <p class="why-sub reveal d2">
+            Combinamos productos y técnicas modernas con un servicio personalizado para que empresas
+            y propietarios de vivienda disfruten espacios impecables, sin complicaciones.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <div class="f-card reveal">
+            <div class="f-num" aria-hidden="true">01</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h3>Atención al Detalle</h3>
+            <p>Cuidamos cada rincón como si fuera nuestro. En albercas, oficinas o jardines, ningún detalle se nos escapa.</p>
+          </div>
+
+          <div class="f-card reveal d1">
+            <div class="f-num" aria-hidden="true">02</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-flask"></i>
+            </div>
+            <h3>Técnicas Modernas</h3>
+            <p>Utilizamos productos y equipo actual para garantizar resultados óptimos, seguros y duraderos.</p>
+          </div>
+
+          <div class="f-card reveal d2">
+            <div class="f-num" aria-hidden="true">03</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <h3>Personal Capacitado</h3>
+            <p>Nuestro equipo está capacitado para tratar tus espacios residenciales o corporativos con total profesionalismo.</p>
+          </div>
+
+          <div class="f-card reveal d3">
+            <div class="f-num" aria-hidden="true">04</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <h3>Compromiso Total</h3>
+            <p>Tu satisfacción es nuestra prioridad. Trabajamos para que tus espacios luzcan siempre impecables.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         SERVICIOS — con fotos reales
+    ══════════════════════════════════════════════════ -->
+    <section id="servicios" aria-labelledby="serv-heading">
+      <div class="hero-parallax-bg" data-parallax aria-hidden="true"
+           style="background-image:url('assets/servicio-jardines.png');"></div>
+      <div class="section-tint" aria-hidden="true"></div>
+
+      <div class="container">
+
+        <div class="ambientes-top">
+          <div class="reveal">
+            <div class="label">Nuestros Servicios</div>
+            <h2 class="section-title" id="serv-heading">
+              Tres soluciones,<br>
+              <span class="gold">un mismo estándar de calidad</span>
+            </h2>
+            <p style="color:var(--gray); margin-top:16px; font-size:15.5px; max-width:440px; line-height:1.7;">
+              Elige el servicio que tu espacio necesita. Nosotros ponemos el resto.
+            </p>
+          </div>
+          <div class="reveal d2">
+            <span class="ambiente-pill">Cotización sin compromiso</span>
+          </div>
+        </div>
+
+        <div class="ambientes-grid">
+
+          <!-- Albercas -->
+          <div class="amb-card reveal">
+            <img class="amb-img"
+              src="assets/servicio-albercas.png"
+              alt="Técnico de Servi-Express dando mantenimiento a una alberca residencial">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(33,150,243,0.18); border-color:rgba(100,181,246,0.45);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-water-ladder" style="color:#7ec8ff;"></i>
+              </div>
+              <h3>Mantenimiento de Albercas</h3>
+              <p>Agua cristalina y en perfectas condiciones. Limpieza, control químico y revisión de equipo.</p>
+              <div class="amb-temp">Servicio 01 — Albercas</div>
+            </div>
+          </div>
+
+          <!-- Oficinas y Departamentos -->
+          <div class="amb-card reveal d1">
+            <img class="amb-img"
+              src="assets/servicio-oficinas.png"
+              alt="Personal de Servi-Express realizando limpieza profesional de oficina">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(76,175,80,0.18); border-color:rgba(129,199,132,0.45);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-building" style="color:#a5e8a8;"></i>
+              </div>
+              <h3>Limpieza de Oficinas y Departamentos</h3>
+              <p>Espacios limpios, ordenados y saludables para empresas y propietarios de vivienda.</p>
+              <div class="amb-temp">Servicio 02 — Oficinas y Departamentos</div>
+            </div>
+          </div>
+
+          <!-- Jardines -->
+          <div class="amb-card reveal d2">
+            <img class="amb-img"
+              src="assets/servicio-jardines.png"
+              alt="Jardinero de Servi-Express podando arbustos en mantenimiento de jardín">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(76,175,80,0.2); border-color:rgba(129,199,132,0.5);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-leaf" style="color:#a5e8a8;"></i>
+              </div>
+              <h3>Mantenimiento de Jardines</h3>
+              <p>Áreas verdes siempre hermosas y cuidadas: poda, diseño y mantenimiento constante.</p>
+              <div class="amb-temp">Servicio 03 — Jardines</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PROCESO — Cómo trabajamos
+    ══════════════════════════════════════════════════ -->
+    <section id="proceso" aria-labelledby="proceso-heading">
+      <div class="container">
+
+        <div class="proceso-header reveal">
+          <div class="label">Cómo trabajamos</div>
+          <h2 class="section-title" id="proceso-heading">
+            Fácil de contratar, <span class="gold">fácil de confiar</span>
+          </h2>
+          <p>De tu mensaje a un espacio impecable, en tres pasos simples.</p>
+        </div>
+
+        <div class="proceso-grid">
+
+          <div class="proceso-step reveal">
+            <div class="step-number">Paso 01</div>
+            <h3>Contáctanos</h3>
+            <p>Escríbenos por WhatsApp o llena el formulario y cuéntanos qué espacio necesitas cuidar.</p>
+          </div>
+
+          <div class="proceso-step reveal d1">
+            <div class="step-number">Paso 02</div>
+            <h3>Cotización a tu Medida</h3>
+            <p>Evaluamos tus necesidades y te enviamos una propuesta clara, sin sorpresas ni letras chiquitas.</p>
+          </div>
+
+          <div class="proceso-step reveal d2">
+            <div class="step-number">Paso 03</div>
+            <h3>Servicio Impecable</h3>
+            <p>Nuestro equipo llega puntual, con los productos adecuados, y deja tu espacio impecable.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         STATS
+    ══════════════════════════════════════════════════ -->
+    <section id="stats" aria-label="Estadísticas clave">
+      <div class="hero-parallax-bg" data-parallax aria-hidden="true"
+           style="background-image:url('assets/servicio-albercas.png');"></div>
+      <div class="section-tint section-tint--dark" aria-hidden="true"></div>
+      <div class="container">
+        <div class="stats-grid reveal" role="list">
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num" data-count="3" aria-label="3 servicios">0</div>
+            <div class="stat-lbl">Servicios<br>especializados</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num" data-count="100" data-suffix="%" aria-label="100%">0</div>
+            <div class="stat-lbl">Personal capacitado<br>y de confianza</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num" data-count="100" data-suffix="%" aria-label="100%">0</div>
+            <div class="stat-lbl">Satisfacción<br>garantizada</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CONTACTO
+    ══════════════════════════════════════════════════ -->
+    <section id="contacto" aria-labelledby="contact-heading">
+      <div class="container">
+
+        <div class="contact-hdr reveal">
+          <div class="label">Contacto</div>
+          <h2 class="section-title" id="contact-heading">
+            Hablemos de <span class="gold">tu espacio</span>
+          </h2>
+          <p>Solicita tu cotización gratuita. Te respondemos por WhatsApp de inmediato.</p>
+        </div>
+
+        <div class="contact-box reveal">
+
+          <!-- Info panel -->
+          <div class="contact-info">
+            <h3>Atención Personalizada</h3>
+            <p class="ci-sub">Soluciones que facilitan tu día a día.</p>
+
+            <ul class="ci-list">
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>WhatsApp</h4>
+                  <p>Escríbenos y cotizamos en minutos.</p>
+                  <a href="https://wa.me/529841659240?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20con%20Servi-Express."
+                     target="_blank" rel="noopener noreferrer" class="ci-wa-link">
+                    984 165 9240 →
+                  </a>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Teléfonos</h4>
+                  <p>
+                    <a href="tel:+529841659240">984 165 9240</a><br>
+                    <a href="tel:+529992250096">999 225 0096</a>
+                  </p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-broom"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Servicios</h4>
+                  <p>Albercas · Oficinas y Departamentos · Jardines</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Form -->
+          <div class="contact-form-wrap">
+            <h3>Solicitar Cotización</h3>
+            <form id="wa-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="f-name">Nombre completo</label>
+                  <input type="text" id="f-name" class="form-control"
+                         placeholder="Ej. Nombre Apellido" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="f-interest">¿Qué necesitas?</label>
+                  <select id="f-interest" class="form-control">
+                    <option>Mantenimiento de Albercas</option>
+                    <option>Limpieza de Oficinas y Departamentos</option>
+                    <option>Mantenimiento de Jardines</option>
+                    <option>Cotización general</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="f-msg">Detalle del servicio</label>
+                <textarea id="f-msg" class="form-control" rows="4" required
+                          placeholder="Describe el espacio, ubicación o cualquier detalle relevante…"></textarea>
+              </div>
+              <button type="submit" class="form-submit">
+                <i class="fa-brands fa-whatsapp"></i>
+                Enviar a WhatsApp
+              </button>
+              <p class="form-note">
+                Al enviar serás redirigido a WhatsApp para continuar la conversación.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo-full.png" alt="Servi-Express" class="footer-logo-img">
+          <p class="footer-tagline">Soluciones que facilitan tu día a día.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <a href="#hero">Inicio</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#proceso">Proceso</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <a href="#servicios">Mantenimiento de Albercas</a>
+          <a href="#servicios">Limpieza de Oficinas y Departamentos</a>
+          <a href="#servicios">Mantenimiento de Jardines</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="https://wa.me/529841659240" target="_blank" rel="noopener noreferrer">984 165 9240</a>
+          <a href="tel:+529992250096">999 225 0096</a>
+        </div>
+      </div>
+
+      <div class="footer-inner">
+        <p class="footer-copy">
+          &copy; <span id="year"></span> Servi-Express. Todos los derechos reservados.
+        </p>
+        <div class="footer-socials">
+          <a href="https://wa.me/529841659240" target="_blank"
+             rel="noopener noreferrer" class="footer-soc" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="tel:+529841659240" class="footer-soc" aria-label="Llamar">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       FLOATING WHATSAPP
+  ══════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/529841659240?text=Hola%2C%20visit%C3%A9%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n."
+     target="_blank" rel="noopener noreferrer"
+     class="wa-btn" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
